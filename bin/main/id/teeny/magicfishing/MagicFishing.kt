@@ -3,7 +3,7 @@ package id.irwan.magicfishing
 import io.github.thebusybiscuit.slimefun4.api.SlimefunAddon
 import org.bukkit.plugin.java.JavaPlugin
 
-const val GITHUB_URL = "https://github.com/teenylutus"
+const val GITHUB_URL = "https://github.com/mybezo/"
 
 class MagicFishing : JavaPlugin() {
 
